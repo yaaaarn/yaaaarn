@@ -4,9 +4,9 @@
   <img src="https://codeberg.org/y3/.profile/raw/branch/main/hello.svg" width="200" />
   <br/><br/>
     
-  my name is yarncat!
+  hi i'm yarncat!
 
-  i like nix
+  i've moved to [at://yarncat.moe](https://tangled.org/yarncat.moe)
 
   ── ⟢ ・⸝⸝
 

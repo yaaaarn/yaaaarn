@@ -1,7 +1,7 @@
 <div align="center">
 
   <br/>
-  <img src="https://codeberg.org/y3/.profile/raw/branch/main/hello.svg" width="200" />
+  <img src="https://raw.githubusercontent.com/yaaaarn/yaaaarn/refs/heads/main/hello.svg" width="200" />
   <br/><br/>
     
   hi i'm yarncat!
